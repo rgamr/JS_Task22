@@ -26,6 +26,4 @@ function validateData() {
     result.innerHTML = "Passwords do not match!";
     return false;
   }
-
-  return true;
 }
